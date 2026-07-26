@@ -1,4 +1,4 @@
-![NCC Computer Club Logo](assets/ncc-computer-club-logo.svg)
+![NCC Computer Club Logo](https://github.com/NCC-Computer-Club-Projects/.github/blob/main/profile/assets/ncc-computer-club-logo.svg)
 
 # NCC Computer Club Projects
 
